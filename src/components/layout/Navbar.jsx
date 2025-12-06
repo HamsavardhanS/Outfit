@@ -42,30 +42,18 @@ const Navbar = () => {
 
                     {/* Desktop Navigation */}
                     <div className="hidden md:flex items-center space-x-8">
-                        <button
-                            onClick={() => window.location.href = '/products?category=men'}
-                            className="text-gray-700 dark:text-gray-300 hover:text-neon-purple transition-colors cursor-pointer"
-                        >
+                        <Link to="/products?category=men" className="text-gray-700 dark:text-gray-300 hover:text-neon-purple transition-colors">
                             Men
-                        </button>
-                        <button
-                            onClick={() => window.location.href = '/products?category=women'}
-                            className="text-gray-700 dark:text-gray-300 hover:text-neon-purple transition-colors cursor-pointer"
-                        >
+                        </Link>
+                        <Link to="/products?category=women" className="text-gray-700 dark:text-gray-300 hover:text-neon-purple transition-colors">
                             Women
-                        </button>
-                        <button
-                            onClick={() => window.location.href = '/products?category=kids'}
-                            className="text-gray-700 dark:text-gray-300 hover:text-neon-purple transition-colors cursor-pointer"
-                        >
+                        </Link>
+                        <Link to="/products?category=kids" className="text-gray-700 dark:text-gray-300 hover:text-neon-purple transition-colors">
                             Kids
-                        </button>
-                        <button
-                            onClick={() => window.location.href = '/products?category=accessories'}
-                            className="text-gray-700 dark:text-gray-300 hover:text-neon-purple transition-colors cursor-pointer"
-                        >
+                        </Link>
+                        <Link to="/products?category=accessories" className="text-gray-700 dark:text-gray-300 hover:text-neon-purple transition-colors">
                             Accessories
-                        </button>
+                        </Link>
                     </div>
 
                     {/* Search Bar */}
@@ -181,10 +169,10 @@ const Navbar = () => {
                             </div>
                         </form>
                         <div className="space-y-2">
-                            <button onClick={() => window.location.href = '/products?category=men'} className="block py-2 hover:text-neon-purple w-full text-left">Men</button>
-                            <button onClick={() => window.location.href = '/products?category=women'} className="block py-2 hover:text-neon-purple w-full text-left">Women</button>
-                            <button onClick={() => window.location.href = '/products?category=kids'} className="block py-2 hover:text-neon-purple w-full text-left">Kids</button>
-                            <button onClick={() => window.location.href = '/products?category=accessories'} className="block py-2 hover:text-neon-purple w-full text-left">Accessories</button>
+                            <Link to="/products?category=men" className="block py-2 hover:text-neon-purple">Men</Link>
+                            <Link to="/products?category=women" className="block py-2 hover:text-neon-purple">Women</Link>
+                            <Link to="/products?category=kids" className="block py-2 hover:text-neon-purple">Kids</Link>
+                            <Link to="/products?category=accessories" className="block py-2 hover:text-neon-purple">Accessories</Link>
                         </div>
                     </div>
                 )}

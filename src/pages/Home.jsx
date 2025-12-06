@@ -168,19 +168,15 @@ const Home = () => {
                     <h2 className="text-4xl font-bold text-center mb-12">Shop by Category</h2>
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
                         {CATEGORIES.map((category) => (
-                            <div
-                                key={category.id}
-                                onClick={() => window.location.href = `/products?category=${category.slug}`}
-                                className="cursor-pointer"
-                            >
-                                <Card hover3d className="group">
+                            <Link key={category.id} to={`/products?category=${category.slug}`}>
+                                <Card hover3d className="group cursor-pointer">
                                     <div className="aspect-square bg-gradient-to-br from-purple-500/20 to-pink-500/20 flex items-center justify-center">
                                         <h3 className="text-2xl font-bold group-hover:scale-110 transition-transform">
                                             {category.name}
                                         </h3>
                                     </div>
                                 </Card>
-                            </div>
+                            </Link>
                         ))}
                     </div>
                 </div>
